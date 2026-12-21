@@ -1,6 +1,6 @@
 {
   "login": "Hadifard",
-  "generatedAt": "2026-12-19T10:10:58.512Z",
+  "generatedAt": "2026-12-21T12:01:52.413Z",
   "repos": [
     {
       "name": "mnist-mlp-3d-inference-visualizer",
@@ -149,6 +149,29 @@
         "https://raw.githubusercontent.com/Hadifard/dropout-deep-learning-visualization/main/assets/screenshots/screenshot-noisy-data.png",
         "https://raw.githubusercontent.com/Hadifard/dropout-deep-learning-visualization/main/assets/screenshots/screenshot-uniform-data.png",
         "https://opengraph.githubassets.com/d753b0c8306b1eae381705d8244589757cfdccd0f2aba82be50fc0b4f9d96389/Hadifard/dropout-deep-learning-visualization"
+      ]
+    },
+    {
+      "name": "prez-ai",
+      "description": "PREZ: cut the tokens AI coding agents spend reading command output. 83% fewer tokens on everyday commands. Claude Code, Codex, Gemini CLI, Cursor, Copilot.",
+      "url": "https://github.com/Hadifard/prez-ai",
+      "homepage": "https://github.com/Hadifard/prez-ai",
+      "language": "Rust",
+      "languageColor": "#dea584",
+      "stars": 1,
+      "topics": [
+        "ai",
+        "claude-code",
+        "cli",
+        "codex",
+        "cursor",
+        "developer-tools"
+      ],
+      "pinned": false,
+      "images": [
+        "https://raw.githubusercontent.com/Hadifard/prez-ai/main/docs/img/dashboard.png",
+        "https://raw.githubusercontent.com/Hadifard/prez-ai/main/assets/prez.png",
+        "https://opengraph.githubassets.com/55bc1d2b7c24f67187b75ebcefb67bb83a32ec200d977c78f2cd7aa4f7740258/Hadifard/prez-ai"
       ]
     },
     {
