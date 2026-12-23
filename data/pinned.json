@@ -1,6 +1,6 @@
 {
   "login": "Hadifard",
-  "generatedAt": "2026-12-21T12:01:52.413Z",
+  "generatedAt": "2026-12-23T11:40:14.832Z",
   "repos": [
     {
       "name": "mnist-mlp-3d-inference-visualizer",
@@ -169,6 +169,7 @@
       ],
       "pinned": false,
       "images": [
+        "https://raw.githubusercontent.com/Hadifard/prez-ai/main/docs/img/dashboard.png%3Fv%3D0.2.1",
         "https://raw.githubusercontent.com/Hadifard/prez-ai/main/docs/img/dashboard.png",
         "https://raw.githubusercontent.com/Hadifard/prez-ai/main/assets/prez.png",
         "https://opengraph.githubassets.com/55bc1d2b7c24f67187b75ebcefb67bb83a32ec200d977c78f2cd7aa4f7740258/Hadifard/prez-ai"
